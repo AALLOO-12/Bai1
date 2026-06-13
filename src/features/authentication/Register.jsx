@@ -64,6 +64,6 @@ function Register() {
       </p>
     </div>
   );
-}
+}//okok
 
 export default Register;

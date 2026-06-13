@@ -10,17 +10,17 @@ function Login() {
     e.preventDefault();
 
     if (!username.trim() || !password.trim()) {
-      setError("Username và Password không được để trống");
+      setError("Tên người dùng & mật khẩu không được để trống.");
       return;
     }
 
     setError("");
-    alert("Đăng nhập thành công!");
+    alert("Đã đăng nhập.");
   };
 
   return (
     <div className="container">
-      <h2>Đăng nhập</h2>
+      <h2>Trang đăng nhập</h2>
 
       <form onSubmit={handleLogin}>
         <input
@@ -43,7 +43,7 @@ function Login() {
       </form>
 
       <p>
-        Chưa có tài khoản? <Link to="/register">Đăng ký</Link>
+        <Link to="/register">Đăng ký</Link> nếu bạn chưa có tài khoản
       </p>
     </div>
   );

@@ -1,0 +1,53 @@
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #000000;
+    padding: 20px;
+}
+
+.task-cont {
+    max-width: 500px;
+    background: #99999999;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(24, 24, 24, 0.1);
+}
+
+.task-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    margin-bottom: 10px;
+    border: 1px solid #000000;
+    border-radius: 6px;
+    background-color: #004db9;
+}
+
+.task-title {
+    font-size: 15px;
+    font-weight: 500;
+    color: #ffffff;
+}
+
+.status-badge {
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.status-todo {
+    background-color: #ff0000;
+    color: #ffffff;
+}
+
+.status-in-progress {
+    background-color: #ffff00;
+    color: #ffffff;
+}
+
+.status-done {
+    background-color: #00ff00;
+    color: #ffffff;
+}
